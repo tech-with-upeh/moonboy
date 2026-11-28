@@ -9,7 +9,7 @@ export const dynamic = "force-dynamic";
 const BACKGROUNDS: Record<string, string> = {
   "1": "/box1.png",
   "2": "/box2.png",
-  "3": "/box3.jpg",
+  "3": "/box3.JPG",
   "4": "/box4.png",
 };
 
