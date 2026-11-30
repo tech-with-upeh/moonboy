@@ -22,7 +22,7 @@ const config: Config = {
       fontFamily: {
         script: ["var(--font-script)", "cursive"],
         body: ["var(--font-lora)", "serif"],
-        ui: ["var(--font-quicksand)", "sans-serif"],
+        ui: ["var(--font-ui)", "sans-serif"],
       },
       maxWidth: {
         page: "1100px",

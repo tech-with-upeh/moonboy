@@ -90,7 +90,7 @@ export default function Header() {
         </div>
 
         <div
-          className={`mx-auto overflow-hidden transition-[max-height] duration-300 ease-in-out md:hidden ${open ? "min-w-full min-h-full bg-white fixed top-0 left-0" : "max-h-0 relative max-w-0"}`}
+          className={`mx-auto overflow-hidden transition-[max-height] duration-300 ease-in-out md:hidden ${open ? "z-50 min-w-full min-h-full bg-white fixed top-0 left-0" : "max-h-0 relative max-w-0"}`}
         >
           <button
             type="button"

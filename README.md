@@ -12,7 +12,7 @@ a Cloudflare Worker cache.
 
 - **Framework:** Next.js 14 (App Router), React 18, TypeScript
 - **Styling:** Tailwind CSS, CSS variables for the palette
-- **Fonts:** `@fontsource` WindSong (script), Lora (body), Libre Baskerville (UI)
+- **Fonts:** `@fontsource` WindSong (script), Ballet (featured title), Lora (body), Libre Baskerville (UI)
 - **Database:** PostgreSQL with Prisma
 - **Editor:** Tiptap 2
 - **Auth:** custom HMAC-signed admin session cookie + bcrypt password hashes
@@ -60,7 +60,6 @@ app/
     privacy-policy/page.tsx
     login/page.tsx               admin sign-in
     not-found.tsx
-    bg/[n]/page.tsx              background preview route for the homepage block
   admin/
     layout.tsx                   authenticated dashboard shell
     page.tsx ...                 dashboard pages
@@ -234,8 +233,5 @@ These are known gaps in the current implementation rather than intended design:
   data is recorded but not yet displayed.
 - Some author display text is hardcoded (`Jaylynne` in `PostMeta`, `Moonboy` in
   the admin shell) rather than read from the database.
-- `/bg/[n]` is a preview route for the four homepage background images. The
-  `/bg/3` route points at `/box3.jpg`, while the checked-in file is
-  `box3.JPG`, which will fail on case-sensitive hosting.
 - Footer rendering is inconsistent: some pages include it explicitly, others do
   not, and the decorative left/right images are currently hidden.
